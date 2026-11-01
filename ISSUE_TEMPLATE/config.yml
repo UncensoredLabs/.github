@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation and example improvements
+    url: https://github.com/UncensoredLabs/uncensored-ai-api/issues
+    about: Report a reproducible documentation issue with private data removed.
+  - name: Private account, billing or security support
+    url: https://t.me/UncensoredLabsDevBot
+    about: Use Support in the official bot. Never post keys or private account details in an issue.
+  - name: API documentation
+    url: https://uncensoredlabs.dev/docs
+    about: Start here for setup, model IDs, streaming and error handling.
